@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.genxnext.online'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "app.genxnext.online"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    signingConfigs {
+        release {
+            def ksPath = System.getenv("OTV_KEYSTORE_PATH") ?: "keystore/myProject_keyAndCertBundle_2.jks"
+            def ksFile = rootProject.file(ksPath)
+            if (ksFile.exists() && System.getenv("OTV_KEYSTORE_PASSWORD")) {
+                storeFile ksFile
+                storePassword System.getenv("OTV_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("OTV_KEY_ALIAS")
+                keyPassword System.getenv("OTV_KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            }
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+}
