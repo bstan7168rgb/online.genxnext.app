@@ -1,4 +1,3 @@
-
 1. Repository & Codespace Setup
 Initialize your workspace directly in your terminal, Cloud Shell, or GitHub Codespaces:
 # 1. Create project workspace
