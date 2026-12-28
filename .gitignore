@@ -1,0 +1,22 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keystores & secrets (NEVER commit!)
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
