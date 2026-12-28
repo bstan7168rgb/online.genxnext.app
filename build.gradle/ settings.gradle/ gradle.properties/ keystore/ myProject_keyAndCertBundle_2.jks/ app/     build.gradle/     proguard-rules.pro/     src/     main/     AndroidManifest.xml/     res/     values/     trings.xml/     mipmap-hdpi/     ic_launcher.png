@@ -1,21 +1,21 @@
 framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google
 genxnext-android/
-├── build.gradle
-├── settings.gradle
-├── gradle.properties
-├── keystore/
-│   └── myProject_keyAndCertBundle_2.jks
-└── app/
-    ├── build.gradle
-    ├── proguard-rules.pro
-    └── src/
-        └── main/
-            ├── AndroidManifest.xml
-            └── res/
-                ├── values/
-                │   └── strings.xml
-                └── mipmap-hdpi/
-                └──ic_launcher.png
+build.gradle/
+settings.gradle/
+gradle.properties/
+keystore/
+myProject_keyAndCertBundle_2.jks/
+app/
+    build.gradle/
+    proguard-rules.pro/
+    src/
+    main/
+    AndroidManifest.xml/
+    res/
+    values/
+    trings.xml/
+    mipmap-hdpi/
+    ic_launcher.png
 Google Play & Firebase App Bundle Deployment Guide
 ​Artifact: app/build/outputs/bundle/release/app-release.aab
 Package Name: online.genxnext.app
