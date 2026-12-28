@@ -1,0 +1,8 @@
+*.jks
+*.keystore
+.env*
+!.env.example
+node_modules/
+build/
+.gradle/
+.DS_Store
